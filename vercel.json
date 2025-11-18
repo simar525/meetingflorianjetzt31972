@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://meet.google.com/gmy-utdw-wgb/$1"
+ }
+  ]
+}
